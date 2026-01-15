@@ -1,0 +1,10 @@
+التيرمينال الاولى:
+uvicorn main:app --reload
+تشغيل السيرفر
+
+التيرمينال الثانية:
+streamlit run frontend.py
+فتح الموقع
+
+كل ماضيف صور في في فولدر input_images انفذ
+python batch_processor.py
